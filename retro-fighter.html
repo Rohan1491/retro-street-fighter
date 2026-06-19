@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Retro Street Fighter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="retro-fighter.css">
+</head>
+<body>
+  <div class="cabinet">
+    <div class="marquee">RETRO STREET FIGHTER</div>
+
+    <div class="screen">
+      <div class="hud">
+        <div class="hud-side">
+          <div class="hud-name"><img class="hud-icon" id="icon-p1" alt=""><span id="name-p1">P1</span></div>
+          <div class="hp-bar hp-bar-p1"><div class="hp-fill" id="hp-p1"></div></div>
+          <div class="round-pips" id="pips-p1"></div>
+        </div>
+        <div class="hud-timer" id="timer">99</div>
+        <div class="hud-side hud-side-right">
+          <div class="hud-name"><span id="name-p2">P2</span><img class="hud-icon" id="icon-p2" alt=""></div>
+          <div class="hp-bar hp-bar-p2"><div class="hp-fill" id="hp-p2"></div></div>
+          <div class="round-pips" id="pips-p2"></div>
+        </div>
+      </div>
+
+      <canvas id="game" width="1152" height="672"></canvas>
+      <div class="announcer hidden" id="announcer"></div>
+      <div class="status" id="status">ROUND 1</div>
+      <div class="crt-overlay"></div>
+    </div>
+
+    <div class="controls-hint">
+      <div>P1: <kbd>A</kbd>/<kbd>D</kbd> Move &nbsp; <kbd>W</kbd> Jump &nbsp; <kbd>S</kbd> Block &nbsp; <kbd>F</kbd> Punch &nbsp; <kbd>G</kbd> Kick &nbsp; <kbd>H</kbd> Special</div>
+      <div>P2: <kbd>&larr;</kbd>/<kbd>&rarr;</kbd> Move &nbsp; <kbd>&uarr;</kbd> Jump &nbsp; <kbd>&darr;</kbd> Block &nbsp; <kbd>K</kbd> Punch &nbsp; <kbd>L</kbd> Kick &nbsp; <kbd>O</kbd> Special</div>
+    </div>
+
+    <button id="reset">INSERT COIN / RESTART</button>
+  </div>
+
+  <div class="overlay hidden" id="overlay">
+    <div class="overlay-panel">
+      <p id="winner-text"></p>
+      <button id="overlay-reset">Restart Match</button>
+    </div>
+  </div>
+
+  <script src="retro-fighter.js"></script>
+</body>
+</html>

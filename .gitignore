@@ -7,3 +7,17 @@ node_modules/
 dist/
 build/
 .DS_Store
+.vscode/
+
+# Raw/unprocessed source art - the game only needs the cropped, background-removed
+# versions already committed under assets/. Keep the large originals out of the repo.
+Street fighter/
+
+# Unrelated scratch projects living in this same folder, not part of this game
+index.html
+script.js
+style.css
+fight.html
+fight.js
+fight.css
+assets/characters/
