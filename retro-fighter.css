@@ -87,8 +87,8 @@ body {
 }
 
 .hud-icon {
-  width: 34px;
-  height: 34px;
+  width: 75px;
+  height: 75px;
   object-fit: cover;
   border: 3px solid #fff;
   display: none;
