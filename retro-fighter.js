@@ -79,9 +79,12 @@ const CHARACTERS = {
     facingBase: 1, // source art is drawn facing right
     images: {
       idle: 'assets/sprites/p1/idle.png',
-      walk: ['assets/sprites/p1/walk.png', 'assets/sprites/p1/walk2.png'],
+      walk: ['assets/sprites/p1/walk.png', 'assets/sprites/p1/walk2.png', 'assets/sprites/p1/walk3.png'],
       punch: 'assets/sprites/p1/punch.png',
       jump: 'assets/sprites/p1/jump.png',
+      kick: 'assets/sprites/p1/kick.png',
+      block: 'assets/sprites/p1/block.png',
+      win: 'assets/sprites/p1/win.png',
     },
     keys: { left: 'a', right: 'd', jump: 'w', block: 's', punch: 'f', kick: 'g', special: 'h' },
   },
